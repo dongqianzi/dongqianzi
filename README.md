@@ -1,16 +1,20 @@
-## Hi there 👋
+# 东千子 · dongqianzi
 
-<!--
-**dongqianzi/dongqianzi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+建筑学出身，目前在读计算机科学与技术第二学士学位，预计 2027 年毕业。关注 Web 应用开发与 AI 角色的长期记忆。
 
-Here are some ideas to get you started:
+## 正在做的项目
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 未央 · WEIYANG
+
+如果今天和一个 AI 角色约好，等下第一场雪时一起出门，几周后再打开对话，它还记得这件事吗？
+
+这是我在毕业设计里想解决的问题。我在探索怎样从长对话中找回与当下有关的约定，以及如何让不同角色各自保留自己的记忆。
+
+## 课程与实训
+
+| 项目 | 实现内容 | 技术 |
+| --- | --- | --- |
+| 校园作业提交与批改系统 | 教师发布作业、批量下载和导出成绩，学生提交文件并查看反馈。课程版本曾部署到华为云。 | Java · Spring Boot · SQL Server · Thymeleaf |
+| 智能家居管理前端 | 通过设备、区域和任务管理页面组织操作，统一处理接口请求和登录令牌。 | Vue 3 · Element Plus · Axios |
+
+目前在寻找 **2027 届软件开发与信息化岗位**，也欢迎实习机会。
