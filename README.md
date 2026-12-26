@@ -18,3 +18,5 @@
 | 智能家居管理前端 | 通过设备、区域和任务管理页面组织操作，统一处理接口请求和登录令牌。 | Vue 3 · Element Plus · Axios |
 
 目前在寻找 **2027 届软件开发与信息化岗位**，也欢迎实习机会。
+
+**求职联系** · [dongqianzi.mail@icloud.com](mailto:dongqianzi.mail@icloud.com)
