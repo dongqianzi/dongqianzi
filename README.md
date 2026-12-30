@@ -12,7 +12,7 @@
 
 这是我在毕业设计里想解决的问题。我在探索怎样从长对话中找回与当下有关的约定，以及如何让不同角色各自保留自己的记忆。
 
-## 课程与实训
+## 软件与交互项目
 
 | 项目 | 实现内容 | 技术 |
 | --- | --- | --- |
@@ -20,6 +20,7 @@
 | [栖居 · 智能家居](https://dongqianzi.github.io/project-showcase/home/) | 通过设备、区域和任务管理页面组织操作，统一处理接口请求和登录令牌。公开版用六台模拟设备演示场景联动。 | Vue 3 · Element Plus · Axios |
 | [泊岸 · 酒店前台](https://dongqianzi.github.io/project-showcase/hotel/) | 重做预订、入住与结算流程。本地版通过事务和版本检查避免重复结算，网页提供模拟体验。 | Python · SQLite |
 | [东子桌面](https://dongqianzi.github.io/project-showcase/) | 用多窗口桌面展示项目，支持窗口切换、图标布局保存和手机访问。 | JavaScript · CSS · GitHub Pages |
+| [断潮令 · TideEdict](https://dongqianzi.github.io/project-showcase/tide/) | 双路实时策略游戏。用固定时间步推进战斗，支持电脑陪练、同屏对战与远征存档。 | JavaScript · Canvas · Web Audio |
 
 ## 建筑与视觉创作
 
